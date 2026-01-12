@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: #f5f5f5;
+  min-height: 100vh;
+}
+
+a {
+  color: #c59d5f;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+
+.auth-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-container {
+  background: #1a1a1a;
+  padding: 2.5rem;
+  border-radius: 12px;
+  width: 380px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,.6);
+}
+
+.auth-container h1 {
+  margin-bottom: .5rem;
+}
+
+.auth-container h2 {
+  margin-bottom: 1.5rem;
+  font-weight: normal;
+  color: #c59d5f;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-container input {
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.auth-container button {
+  padding: 12px;
+  background: #c59d5f;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth-container button:hover {
+  background: #d8b06c;
+}
+
+.auth-container p {
+  margin-top: 1rem;
+}
+
+
+.main-header {
+  background: #000;
+  padding: 1.2rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.main-header h1 {
+  font-size: 1.6rem;
+}
+
+.main-header button {
+  background: transparent;
+  border: 1px solid #c59d5f;
+  color: #c59d5f;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.main-header button:hover {
+  background: #c59d5f;
+  color: #000;
+}
+
+
+section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+
+.info {
+  text-align: center;
+}
+
+.info h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #c59d5f;
+}
+
+.info p {
+  max-width: 700px;
+  margin: .5rem auto;
+  line-height: 1.6;
+}
+
+
+.citas {
+  margin-top: 2rem;
+}
+
+.citas h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: #c59d5f;
+}
+
+.citas form {
+  background: #1a1a1a;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 0 auto 3rem auto;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.citas form input,
+.citas form select {
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+}
+
+.citas form button {
+  grid-column: span 2;
+  padding: 14px;
+  background: #c59d5f;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.citas form button:hover {
+  background: #d8b06c;
+}
+
+#listaCitas {
+  max-width: 900px;
+  margin: 0 auto;
+  list-style: none;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+#listaCitas li {
+  background: #1f1f1f;
+  padding: 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.4);
+}
+
+
+
+footer {
+  background: #000;
+  margin-top: 4rem;
+  padding: 2rem;
+  text-align: center;
+  font-size: .9rem;
+}
+
+footer p {
+  margin: .5rem 0;
+}
+.btn-delete {
+  background: transparent;
+  border: 1px solid #c59d5f;
+  color: #c59d5f;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background: #c59d5f;
+  color: #000;
+}
+.btn-edit {
+  background: transparent;
+  border: 1px solid #5fa8c5;
+  color: #5fa8c5;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.btn-edit:hover {
+  background: #5fa8c5;
+  color: #000;
+}

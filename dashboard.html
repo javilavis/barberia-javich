@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Barbería Javich</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="main-header">
+    <h1>Barbería Javich ✂️</h1>
+    <button id="logoutBtn">Cerrar sesión</button>
+  </header>
+
+  <section class="info">
+    <h2>Sobre nosotros</h2>
+    <p>
+      En Barbería Javich ofrecemos cortes modernos, clásicos y
+      servicios premium con atención personalizada.
+    </p>
+    <p>
+      📍 UPIICSA, CDMX<br>
+      ⏰ Lunes a Sábado: 10am - 8pm
+    </p>
+  </section>
+
+  <p id="adminLabel" style="text-align:center; color:#c59d5f; display:none;">
+  👑 Vista administrador
+</p>
+
+  <section class="citas">
+    <h2>Administración de citas</h2>
+
+    <form id="citaForm">
+      <input type="text" placeholder="Nombre del cliente" required>
+      <input type="date" required>
+      <input type="time" required>
+      <select required>
+        <option value="">Servicio</option>
+        <option>Corte</option>
+        <option>Corte + Barba</option>
+        <option>Barba</option>
+      </select>
+      <button type="submit">Crear cita</button>
+    </form>
+
+    <ul id="listaCitas">
+    </ul>
+  </section>
+
+  <footer>
+    <p>📞 56 4587 4812</p>
+    <p>
+      Síguenos:
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a> |
+      <a href="https://www.facebook.com/"target="_blank">Facebook</a> |
+      <a href="https://www.whatsapp.com/"target="_blank">WhatsApp</a>
+    </p>
+    <p>© 2026 Barbería Javich</p>
+  </footer>
+
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>
